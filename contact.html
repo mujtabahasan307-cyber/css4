@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Modern UI</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f0f2f5;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .contact-card {
+            background: #fff;
+            width: 100%;
+            max-width: 900px;
+            display: flex;
+            flex-wrap: wrap;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+
+        /* Left Side: Info */
+        .contact-info {
+            flex: 1;
+            background: #131921;
+            color: white;
+            padding: 40px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .contact-info h2 {
+            font-size: 28px;
+            margin-bottom: 20px;
+            color: #febd68;
+        }
+
+        .contact-info p {
+            margin-bottom: 15px;
+            font-size: 16px;
+            opacity: 0.8;
+        }
+
+        /* Right Side: Form */
+        .contact-form {
+            flex: 1.5;
+            padding: 40px;
+        }
+
+        .contact-form h2 {
+            margin-bottom: 25px;
+            color: #333;
+        }
+
+        .input-box {
+            margin-bottom: 20px;
+        }
+
+        .input-box label {
+            display: block;
+            margin-bottom: 5px;
+            color: #666;
+            font-weight: 600;
+        }
+
+        .input-box input, 
+        .input-box textarea {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            outline: none;
+            font-size: 15px;
+            transition: 0.3s;
+        }
+
+        .input-box input:focus, 
+        .input-box textarea:focus {
+            border-color: #febd68;
+            box-shadow: 0 0 5px rgba(254, 189, 104, 0.5);
+        }
+
+        .send-btn {
+            width: 100%;
+            padding: 15px;
+            background: #febd68;
+            border: none;
+            border-radius: 8px;
+            color: #131921;
+            font-size: 17px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .send-btn:hover {
+            background: #f0a445;
+            transform: translateY(-2px);
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .contact-card {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="contact-card">
+        <div class="contact-info">
+            <h2>Get in Touch</h2>
+            <p>📍 Street 123, Karachi, Pakistan</p>
+            <p>📞 +92 300 1234567</p>
+            <p>✉️ support@watchvault.com</p>
+            <p style="margin-top: 20px; font-style: italic;">We'd love to hear from you. Send us a message!</p>
+        </div>
+
+        <div class="contact-form">
+            <h2>Send Message</h2>
+            <form action="#">
+                <div class="input-box">
+                    <label>Your Name</label>
+                    <input type="text" placeholder="Enter name" required>
+                </div>
+
+                <div class="input-box">
+                    <label>Email ID</label>
+                    <input type="email" placeholder="example@mail.com" required>
+                </div>
+
+                <div class="input-box">
+                    <label>Subject</label>
+                    <input type="text" placeholder="How can we help?">
+                </div>
+
+                <div class="input-box">
+                    <label>Message</label>
+                    <textarea rows="4" placeholder="Write your message here..." required></textarea>
+                </div>
+
+                <button type="submit" class="send-btn">Send Message</button>
+            </form>
+        </div>
+    </div>
+
+</body>
+</html>
